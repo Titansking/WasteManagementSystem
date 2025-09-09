@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="ContactUs.css">
+</head>
+<body>
+    <div class="contact-container">
+        <h1>Contact Us</h1>
+        <p>We would love to hear from you. Please fill out the form below:</p>
+        <form action="#" method="post" class="contact-form">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your Name" required>
+            
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Your Email" required>
+
+
+            <label for="Address">Address</label>
+            <input type="Address" id="Address" name="Address" placeholder="Address" required>
+            
+            <label for="message">Message/(Type of waste material & Weight)</label>
+            <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+            <script>
+                function ContactUs() {
+                    window.open("index1.html")
+                }
+            </script>
+            
+            <button type="submit" class="submit-btn" onclick="ContactUs()">Submit</button>
+        </form>
+    </div>
+</body>
+</html>
